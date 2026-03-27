@@ -45,7 +45,7 @@ def extract_text(image_path: str, prompt: str = None) -> str:
         )
 
     message = client.messages.create(
-        model="claude-opus-4-6",
+        model="claude-3-haiku-20240307",
         max_tokens=4096,
         messages=[
             {
