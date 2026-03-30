@@ -39,8 +39,10 @@ def extract_text(image_path: str, prompt: str = None) -> str:
 
     if prompt is None:
         prompt = (
-            "Extract ALL text from this image exactly as it appears. "
-            "Preserve the original language(s), formatting, line breaks, and structure. "
+            "Look at this image carefully. "
+            "If there is any underlined text, extract ONLY the underlined text exactly as it appears. "
+            "If there is no underlined text, extract ALL text from the image exactly as it appears. "
+            "Preserve the original language(s), formatting, and line breaks. "
             "Output only the extracted text — no commentary or explanation."
         )
 
